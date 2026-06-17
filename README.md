@@ -63,6 +63,13 @@ npm install
 npm run dev
 ```
 
+## Live Demo
+
+- **Frontend:** [https://spendwise-fullstack-expense-tracker.netlify.app/]
+- **Backend API:** [https://spendwise-s151.onrender.com]
+
+> Note: The backend is hosted on Render's free tier, so the first request after inactivity may take 30-50 seconds to wake up.
+
 ## Author
 
 Built by Soumya 
